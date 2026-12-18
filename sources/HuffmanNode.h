@@ -1,32 +1,30 @@
-// HuffmanNode.h
-// Node of the Huffman tree (same idea as TreeNode in the BST lecture).
-//   - leaf     : holds a symbol (0..255) and how many times it appears
-//   - internal : holds the sum of its two children, no symbol
-#pragma once
-#include <stdio.h>      // for NULL
+//   - leaf     : btshel a symbol (0..255) and how many times it appears
+//   - internal : btshel el sum of its two children, mn gher symbol
+#pragma once  // 3shan el file yt3ml include mara wahda bas fe kol .cpp, fa el struct myt3arfsh mrten
+#include <stdio.h>
 
-struct HuffmanNode
+struct HuffmanNode  // bn struct node lel tree 3adya
 {
-    int          symbol;    // meaningful only for a leaf
-    long         freq;      // number of occurrences (sum of the children for internal nodes)
-    bool         leaf;
-    HuffmanNode* left;      // edge '0'
-    HuffmanNode* right;     // edge '1'
+    int          symbol;    // el byte (men 0 le 255), bas fel leaf
+    long         freq;      // 3added mar3at zohoor el byte (fel internal = magmoo3 el etnein elly te7to)
+    bool         leaf;      // true lw de leaf, false lw internal
+    HuffmanNode* left; 
+    HuffmanNode* right;
 
-    // empty internal node
+    // constructor lw el internal node fadya
     HuffmanNode()
     {
-        symbol = 0;
-        freq = 0;
-        leaf = false;
+        symbol = 0;         // mfesh byte, nkhlha 0
+        freq = 0;           // mntky baa ybaa b sefr sahsah m3aya @omar
+        leaf = false;       // di mesh leaf zy ma zbtnaha fo2
         left = NULL;
         right = NULL;
     }
 
-    // leaf node
+    // constructor l el leaf bel byte (s) wel frequency (f) bta3to
     HuffmanNode(int s, long f)
     {
-        symbol = s;
+        symbol = s;    
         freq = f;
         leaf = true;
         left = NULL;
