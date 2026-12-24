@@ -45,3 +45,10 @@ look omar, after reviewing the roadmap with Claude, these are the files we will 
 | 21 | Compressor | `showTable()`      | Print the codes of a compressed file                | Omar        |
 | 22 | main.cpp   | `main()`           | Command line options or the 1 to 4 menu             | Omar        |
 
+# Phase 5: File picker (last step)
+
+| #  | File       | Function                       | What it does                                                          | Responsible |
+|----|------------|--------------------------------|-----------------------------------------------------------------------|-------------|
+| 23 | FilePicker | `pickFile()`                   | Open the Windows "Open file" window and return the chosen path        | Amr         |
+| 24 | main.cpp   | `menu()` update                | After choosing 1, 2 or 3, ask: 1. pick it in a window, 2. type a path | Amr         |
+| 25 | Build      | add `FilePicker.cpp`           | Add it to the compile command (the dialog library links by itself)    | Amr         |

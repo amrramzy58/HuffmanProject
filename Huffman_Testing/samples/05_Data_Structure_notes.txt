@@ -1,0 +1,10 @@
+Data Structure - lecture 7 notes (messy, typed in a hurry)
+
+* linked list vs array: insert in the middle is O(n) for both, but the list does not shift anything
+* stack = LIFO, queue = FIFO. Don't mix them up in the exam!!
+* TODO: ask the doctor why the sorted list is used as a priority queue in Huffman
+* Huffman: count the frequencies -> join the two smallest nodes -> repeat until 1 node is left
+* left = 0, right = 1  (bits packed 8 per byte, pad the last byte with zeros)
+
+Reminder: Data Structure quiz on Sunday, bring a pen. Section 3 meets after the Graphic Design lab.
+Barcelona 1899 vs Madrid tonight, so I need to finish this before 9 pm :)
