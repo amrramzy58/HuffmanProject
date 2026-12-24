@@ -1,6 +1,0 @@
-Path test: this file name has spaces, a dash and digits.
-If the picker or the typed path breaks on spaces, this file will show it.
-Path test: this file name has spaces, a dash and digits.
-If the picker or the typed path breaks on spaces, this file will show it.
-Path test: this file name has spaces, a dash and digits.
-If the picker or the typed path breaks on spaces, this file will show it.
