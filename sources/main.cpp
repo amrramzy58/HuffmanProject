@@ -12,6 +12,10 @@
 #include "Compressor.h"
 #include "FileUtils.h"
 
+/*File Select Includes*/
+#include "FilePicker.h"    
+/* End of File Select Includes*/
+
 static void printUsage(const char* program)
 {
     printf("Huffman File Compressor - ECE2103 Data Structures & Algorithms\n\n");
@@ -65,9 +69,36 @@ static int menu()
         }
 
         char path[MAX_PATH_LEN];
-        printf("Enter the file path: ");
-        if (scanf(" %999[^\n]", path) != 1)
+        /*File Select Update*/
+        printf("\nHow do you want to give the file?\n");
+        printf("  1. Pick it in a window\n");
+        printf("  2. Copy / type the path\n");
+        printf("Choose: ");
+
+        char how;
+        if (scanf(" %c", &how) != 1)
             return 0;
+
+        if (how == '1')
+        {
+            if (!pickFile(path, MAX_PATH_LEN, ch == '2'))
+            {
+                printf("No file was chosen.\n");
+                continue;
+            }
+        }
+        else if (how == '2')
+        {
+            printf("Enter the file path: ");
+            if (scanf(" %999[^\n]", path) != 1)
+                return 0;
+        }
+        else
+        {
+            printf("Wrong choice !\n");
+            continue;
+        }
+        /* End of File Select Update*/
         cleanPath(path);
 
         if (ch == '1')
